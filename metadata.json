@@ -1,0 +1,6 @@
+{
+  "name": "Небосвод Навыков — Древо Прокачки",
+  "description": "Интерактивное древо навыков в стиле Skyrim с 5 созвездиями, созданием собственных навыков, начислением опыта и отслеживанием прогресса.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
